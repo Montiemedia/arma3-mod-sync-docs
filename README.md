@@ -1,3 +1,8 @@
+# 🛑 PROJEKT EINGESTELLT / ARCHIVIERT (Stand: 20.12.2026)
+
+Dieses Projekt wurde bewusst beendet und eingefroren. Es findet keine Weiterentwicklung, Wartung oder Fehlerbehebung mehr statt.
+Verwende Code mit Vorsicht.
+
 # MontieMedia Arma 3 Mod Sync Handbuch
 
 Dieses Repository enthält die öffentliche, leicht verständliche Anleitung für den MontieMedia Arma 3 Mod Sync Client.
